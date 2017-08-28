@@ -1,0 +1,89 @@
+:sectnums:
+
+:customer_name: Foobar, Inc.
+:customer_address: 123 Main St, Anytown, US 12345
+
+:event_name: Defcon 2018
+:event_location: Las Vegas, NV
+:event_dates: May 16–18, 2018
+
+= Speaker Agreement
+
+Hello and thank you! It's an honor to speak at your event. This document outlines how we should work together. Please read it carefully and get in touch if you have questions. Hat tip to http://willdayble.com/speaking#speaker-rider[Will Dayble] and https://gist.github.com/malarkey/4031110[Stuff & Nonsense] for the idea.
+
+We’ll always do our best to fulfil your needs and meet your expectations, but it’s important to have things written down so that we both know what’s what, who should do what and when, and what will happen if something goes wrong. In this agreement you won’t find any complicated legal terms or long passages of unreadable text. We’ve no desire to trick you into signing something that you might later regret. What we do want is what’s best for both parties, now and in the future.
+
+== Summary
+
+You **{customer_name}** located at **{customer_address}** (“You”) are hiring us **Renaissance Fitness Inc.** located at **221B Baker St, New York, NY 10011** (“We or Us”) to speak and/or present at **{event_name}** in **{event_location}** on **{event_dates}**.
+
+== Audio and Visual
+
+. It’s 2017, people: Ensure direct HDMI is available. No RGB, no VGA.
+
+. I use my own laptop. If I must use your tech, please make sure it meets the specs I need.
+
+. I usually don't need sound output. I will let you know ahead of time if I do.
+
+. My laptop -- or the speaker monitor -- should be positioned to the side of the stage, within easy view of the most distant place I will be standing on the stage. I move around a lot.
+
+. I like to use wireless mics. , which doesn’t work very well with wired   handheld mic and is impossible behind a podium.
+
+. Have a clear, open stage area. I dance about and wave my arms when I talk. I don’t hide behind podiums or sit on chairs, so we don’t need any of those things on the stage during my talk.
+
+. Tech glitches are never fun, so I will work with your tech team on an A/V check, preferably 30 minutes before I hit the stage.
+
+
+
+
+== Slides and Handouts
+
+. I do not convert my presentations to any standard template. My slides are purposefully crafted for each event, to match the content I deliver on the day.
+
+. I will sometimes supply clients with a copy of my slides in PDF format to distribute to delegates after the event, just ask.
+
+. I retain ownership of all material I produce, and will sometimes make slides or working material available for download online after the event.
+
+. Feel free to take pictures before and during events, but please no flash photography during my talk, I am easily distracted.
+
+. Unless specifically agreed before the talk, you don’t have my permission to record, distribute or resell my talk or any of its material.
+
+
+
+
+== Speaking Topics
+
+. Every presentation is unique, and requires me to speak at some length to someone at your end about the goals of the event. More than one perspective is most valuable.
+
+. While I have created a list of speaking topics I can touch on, I use up-to-the-day relevant information in each talk and jump between a few topics. This means I can’t give my slides much more than a few days before the talk is scheduled.
+
+. I will not wear a suit and I will probably swear a few times.
+
+
+
+
+== Logistics
+
+. To build anticipation and to give time for a thorough audiovisual check, it’s best to schedule a short break before I hit the stage. At the least, ask the event MC to get the audience to stand up and move around.
+
+. Scheduling a break directly after my presentation means people can share “aha” moments and discuss the provocation.
+
++
+// . I like to fly private jets. If private jets are not available, I will fly First Class.
+
+. I like to arrive the night before the event and rest well.
+
+. I like to informally chat to execs and key stakeholders before the event. Dinner the night before is lovely. This helps me to tune in with the group and their goals.
+
+. If you’d like me to hang around and be sociable, just say. As we all know, the real moments happen in conversations after the big event is all wrapped up.
+
+
+
+
+== Fees
+
+. I assess a single fee for speaking events based on my contribution to the value you’ll be receiving. There is never a "`meter running`" on our relationship. You do not need to worry about the size of the event or the length of the talk. I will commit as much time as necessary to fulfill the objectives. This is a unique feature of my speaking engagements.
+
+. My fee does not include meals, transportation, or lodging. These will be invoiced after the event as actually accrued.
+
+TIP: Overbooking a small room is much better than rattling around in a big one, and can have a big impact on how delegates remember the success of the event.
