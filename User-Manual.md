@@ -1,8 +1,14 @@
-:toc:
-
-== Introduction
-
 Hello and welcome to my user manual. It details who I am, what I value, and how best to work with me. It's a living document that updates often. Hat tips to [Leah Fessler](https://qz.com/1046131/writing-a-user-manual-at-work-makes-teams-less-anxious-and-more-productive/) and [Abby Falik](https://www.linkedin.com/pulse/leaders-need-user-manuals-what-i-learned-writing-mine-abby-falik) for the idea.
+
+<!-- TOC insertAnchor:false -->
+
+- [My Values](#my-values)
+- [My Style](#my-style)
+- [How to Communicate With Me](#how-to-communicate-with-me)
+- [How to Help Me](#how-to-help-me)
+- [Work Hours](#work-hours)
+
+<!-- /TOC -->
 
 
 ## My Values
