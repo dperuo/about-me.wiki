@@ -1,10 +1,17 @@
 Hello and welcome to my dev skills list. It details all the skills and technologies I've used on projects. It's a living document that updates often.
 
-<!-- TOC depthTo:2 insertAnchor:false -->
+<!-- TOC insertAnchor:false -->
 
 - [Top Skills](#top-skills)
 - [Client-Side & Design](#client-side--design)
+  - [Client-Side Scripting](#client-side-scripting)
+  - [CSS & Design](#css--design)
+  - [HTML Templates](#html-templates)
+  - [Content Management](#content-management)
 - [Server-Side & Dev-Ops](#server-side--dev-ops)
+  - [Server-Side Scripting](#server-side-scripting)
+  - [Automation & Deployment](#automation--deployment)
+  - [Databases & Platforms](#databases--platforms)
 - [Collaboration & Documentation](#collaboration--documentation)
 - [Testing & Optimization](#testing--optimization)
 - [Experimenting With](#experimenting-with)
