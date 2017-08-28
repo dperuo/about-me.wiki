@@ -1,4 +1,4 @@
-Hello and welcome to my playbook. It details how I to build projects. It's a living document that updates often. Hat tips to http://playbook.thoughtbot.com/[thoughtbot] and http://playbook.hanno.co/[Hanno] for the idea.
+Hello and welcome to my playbook. It details how I to build projects. It's a living document that updates often. Hat tips to [thoughtbot](http://playbook.thoughtbot.com/) and [Hanno](http://playbook.hanno.co/) for the idea.
 
 <!-- TOC insertAnchor:false -->
 
@@ -25,7 +25,7 @@ Use [sensible defaults](https://en.wikipedia.org/wiki/Convention_over_configurat
 
 ## Keep Things Simple and Easy to Understand
 
-Look for simple, elegant solutions. Look for future-proof solutions. Subtract and delete before adding new code. The best solutions [look like magic](https://www.youtube.com/watch?v=r2CbbBLVaPk) and should [Just Work:tm:](https://en.wikipedia.org/wiki/Principle_of_least_astonishment).
+Look for simple, elegant solutions. Look for future-proof solutions. Subtract and delete before adding new code. The best solutions [look like magic](https://www.youtube.com/watch?v=r2CbbBLVaPk) and should [Just Work™️](https://en.wikipedia.org/wiki/Principle_of_least_astonishment).
 
 
 
