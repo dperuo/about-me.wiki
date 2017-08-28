@@ -1,4 +1,4 @@
-Hello and welcome! Please click the links below or in the sidebar to learn more about me and how I like to work.
+Hello and welcome! Please click the links below and in the sidebar to learn more about me and how I like to work.
 
 **[[User Manual]]**<br/>Who I am, what I value, and how best to work with me.
 
