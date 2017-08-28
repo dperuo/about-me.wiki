@@ -18,15 +18,15 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 
 
 
-== My Style
+## My Style
 
-Play to Win:: _Winning_ is very different than _not losing_. If we're going to play the game, let's play the game to win.
+- **Play to Win**<br/>_Winning_ is very different than _not losing_. If we're going to play the game, let's play the game to win.
 
-Maximize ROI:: In both time and money. Focus on value. Leverage your assets. Use force multipliers. https://www.youtube.com/watch?v=TrvLEgPpV8s[Do less]. Find the https://en.wikipedia.org/wiki/OKR[objectives and key results].
+- **Maximize ROI**<br/>In both time and money. Focus on value. Leverage your assets. Use force multipliers. https://www.youtube.com/watch?v=TrvLEgPpV8s[Do less]. Find the https://en.wikipedia.org/wiki/OKR[objectives and key results].
 
-Done Is Better Than Perfect:: Perfection takes too long. Iterate https://www.youtube.com/watch?v=jHyU54GhfGs[often]. Keep the https://en.wikipedia.org/wiki/OODA_loop[feedback loop] as short as possible. https://www.amazon.jobs/principles[Disagree and commit] when needed.
+- **Done Is Better Than Perfect**<br/>Perfection takes too long. Iterate https://www.youtube.com/watch?v=jHyU54GhfGs[often]. Keep the https://en.wikipedia.org/wiki/OODA_loop[feedback loop] as short as possible. https://www.amazon.jobs/principles[Disagree and commit] when needed.
 
-Use the Playbook:: When in doubt, consult the https://gist.github.com/dperuo/d25a6a0117755ca4909f[Playbook].
+- **Use the Playbook**<br/>When in doubt, consult the [[Playbook]].
 
 
 
