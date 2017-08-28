@@ -6,8 +6,8 @@ Hello and welcome! Thank you for your interest. Please read the documents below 
 
 **[[Dev Skills]]**<br/>Hard technical skills I bring to the table.
 
-** [[Speaker Agreement]]<br/>Speaking agreement for conferences and workshops.
+**[[Speaker Agreement]]**<br/>Speaking agreement for conferences and workshops.
 
-** [[Questions]]<br/>Questions I ask with every new engagement.
+**[[Questions]]**<br/>Questions I ask with every new engagement.
 
-** [[Fees]]<br/>How I bill clients.
+**[[Fees]]**<br/>How I bill clients.
