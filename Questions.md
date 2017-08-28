@@ -1,7 +1,33 @@
-Cras justo odio, dapibus ac facilisis in, egestas eget quam. Etiam porta sem malesuada magna mollis euismod. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.
+1. What appeals to you most about working with me?
 
-Donec ullamcorper nulla non metus auctor fringilla. Etiam porta sem malesuada magna mollis euismod. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Maecenas faucibus mollis interdum. Donec id elit non mi porta gravida at eget metus.
+1. How important is this project compared to other initiatives?
 
-Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Curabitur blandit tempus porttitor. Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. Maecenas sed diam eget risus varius blandit sit amet non magna. Curabitur blandit tempus porttitor.
+1. Have you made a commitment to proceed, or are you still analyzing?
 
-Nulla vitae elit libero, a pharetra augue. Nulla vitae elit libero, a pharetra augue. Aenean lacinia bibendum nulla sed consectetur. Vestibulum id ligula porta felis euismod semper.
+1. Who controls the resources required to make this happen?
+
+1. Have you tried this before? What were the results?
+
+1. Imagine the ideal outcome for this project. What does that look like?
+
+1. How does the ideal outcome make you feel?
+
+1. What will these results mean for your organization?
+
+1. How would you feel if this project fails?
+
+1. Are you awaiting the results of any other initiatives or decisions?
+
+1. Do you have to seek anyone else’s approval?
+
+1. In the past, what has occurred to derail potential projects like this?
+
+1. Is anything likely to change in the organization in the near future?
+
+1. What haven’t I asked you that I should have about the environment?
+
+1. Is there anything we haven’t discussed which could get in the way?
+
+1. What, if anything, do you additionally need to hear from me?
+
+1. If I get this proposal to you tomorrow, how soon will you decide?
