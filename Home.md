@@ -12,4 +12,4 @@ Hello and welcome! Please click the links below or in the sidebar to learn more 
 
 **[[Fees]]**<br/>How I bill clients.
 
-_link::https://gist.github.com/dperuo/2e999d78086e1fe28cc9f574095607fe[Gists]_
+[_Original Gists_](https://gist.github.com/dperuo/2e999d78086e1fe28cc9f574095607fe)
