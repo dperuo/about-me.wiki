@@ -31,9 +31,9 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 
 - **Play to Win**<br/>_Winning_ is very different than _not losing_. If we're going to play the game, let's play the game to win.
 
-- **Maximize ROI**<br/>In both time and money. Focus on value. Leverage your assets. Use force multipliers. https://www.youtube.com/watch?v=TrvLEgPpV8s[Do less]. Find the https://en.wikipedia.org/wiki/OKR[objectives and key results].
+- **Maximize ROI**<br/>In both time and money. Focus on value. Leverage your assets. Use force multipliers. [Do less](https://www.youtube.com/watch?v=TrvLEgPpV8s). Find the [objectives and key results](https://en.wikipedia.org/wiki/OKR).
 
-- **Done Is Better Than Perfect**<br/>Perfection takes too long. Iterate https://www.youtube.com/watch?v=jHyU54GhfGs[often]. Keep the https://en.wikipedia.org/wiki/OODA_loop[feedback loop] as short as possible. https://www.amazon.jobs/principles[Disagree and commit] when needed.
+- **Done Is Better Than Perfect**<br/>Perfection takes too long. Iterate [often](https://www.youtube.com/watch?v=jHyU54GhfGs). Keep the [feedback loop](https://en.wikipedia.org/wiki/OODA_loop) as short as possible. [Disagree and commit](https://www.amazon.jobs/principles) when needed.
 
 - **Use the Playbook**<br/>When in doubt, consult the [[Playbook]].
 
