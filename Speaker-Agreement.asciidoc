@@ -1,5 +1,4 @@
 :sectnums:
-:toc: preamble
 
 :customer_name: Foobar, Inc.
 :customer_address: 123 Main St, Anytown, US 12345
