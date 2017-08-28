@@ -1,7 +1,3 @@
-Hello and Welcome!
-
-
-
 - [[User Manual]]
   - Who I am, what I value, and how best to work with me.
 
