@@ -1,6 +1,6 @@
 Hello and welcome to my playbook. It details how I to build projects. It's a living document that updates often. Hat tips to [thoughtbot](http://playbook.thoughtbot.com/) and [Hanno](http://playbook.hanno.co/) for the idea.
 
-<!-- TOC -->
+<!-- TOC insertAnchor:false -->
 
 - [Value Convention over Configuration](#value-convention-over-configuration)
 - [Keep Things Simple and Easy to Understand](#keep-things-simple-and-easy-to-understand)
@@ -17,81 +17,70 @@ Hello and welcome to my playbook. It details how I to build projects. It's a liv
 <!-- /TOC -->
 
 
-<a id="markdown-value-convention-over-configuration" name="value-convention-over-configuration"></a>
 ## Value Convention over Configuration
 
 Use [sensible defaults](https://en.wikipedia.org/wiki/Convention_over_configuration), common architectures, and common styleguides across all projects.
 
 
 
-<a id="markdown-keep-things-simple-and-easy-to-understand" name="keep-things-simple-and-easy-to-understand"></a>
 ## Keep Things Simple and Easy to Understand
 
 Look for simple, elegant solutions. Look for future-proof solutions. Subtract and delete before adding new code. The best solutions [look like magic](https://www.youtube.com/watch?v=r2CbbBLVaPk) and should [Just Work(TM)](https://en.wikipedia.org/wiki/Principle_of_least_astonishment).
 
 
 
-<a id="markdown-done-is-better-than-perfect" name="done-is-better-than-perfect"></a>
 ## Done Is Better Than Perfect
 
 Perfection takes too long. Iterate [often](https://www.youtube.com/watch?v=jHyU54GhfGs). Keep the [feedback loop](https://www.youtube.com/watch?v=jHyU54GhfGs) as short as possible. [Disagree and commit](https://www.youtube.com/watch?v=jHyU54GhfGs) when needed.
 
 
 
-<a id="markdown-work-autonomously-take-ownership" name="work-autonomously-take-ownership"></a>
 ## Work Autonomously, Take Ownership
 
 No blame. No excuses. Say what you mean, mean what you say, don't be mean when you say it. Deliver as promised. Trust your team to do the same.
 
 
 
-<a id="markdown-ask-questions-give-answers" name="ask-questions-give-answers"></a>
 ## Ask Questions, Give Answers
 
 Communicate with your team. Ask questions, share answers. Avoid silos. Spread knowledge as quickly as possible. Trust your team to do the same.
 
 
 
-<a id="markdown-dont-repeat-yourself" name="dont-repeat-yourself"></a>
 ## Don't Repeat Yourself
 
 Don't reinvent the wheel. Start with existing options and iterate from there.
 
 
 
-<a id="markdown-automate-everything" name="automate-everything"></a>
 ## Automate Everything
 
 Automate everything. This let's you focus on [deep work](https://www.youtube.com/watch?v=jHyU54GhfGs).
 
 
 
-<a id="markdown-code-should-do-one-thing-well" name="code-should-do-one-thing-well"></a>
 ## Code Should Do One Thing Well
 
 Code should be self-contained and follow [Unix philosophy](https://www.youtube.com/watch?v=jHyU54GhfGs):
 
-. Each module and component does one thing well.
-. Larger, more complex modules and components build on top of smaller, simplier modules and components.
-. All modules and componenets must be "plug-and-play" ready: Adding new modules and componenets to a project must be as simple as importing the appropriate file or folder and wiring it into the project.
+1. Each module and component does one thing well.
+1. Larger, more complex modules and components build on top of smaller, simplier modules and components.
+1. All modules and componenets must be "plug-and-play" ready: Adding new modules and componenets to a project must be as simple as importing the appropriate file or folder and wiring it into the project.
 
 
 
-<a id="markdown-code-should-be-explicit" name="code-should-be-explicit"></a>
 ## Code Should Be Explicit
 
 The purpose of your code should be clear, direct, and easy to grok without searching the rest of the codebase. Avoid implied code. Leave no room for confusion or doubt about what your code does.
 
 
 
-<a id="markdown-use-the-best-tool-for-the-job" name="use-the-best-tool-for-the-job"></a>
 ## Use the Best Tool for the Job
 
 Don't put [square pegs in round holes](https://www.youtube.com/watch?v=jHyU54GhfGs). Use the right tool for the task at hand.
 
 
 
-<a id="markdown-keep-the-end-user-in-mind" name="keep-the-end-user-in-mind"></a>
 ## Keep the End User in Mind
 
 Users should be the heroes of their own stories. Actions should have a narrative with well-defined beginnings, middles, and ends. [Don't make them think](https://www.youtube.com/watch?v=jHyU54GhfGs). Successes should be clearly rewarded. The best narratives [adapt to the user](https://www.youtube.com/watch?v=jHyU54GhfGs).
