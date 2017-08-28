@@ -11,3 +11,5 @@ Hello and welcome! Please click the links below or in the sidebar to learn more 
 **[[Questions]]**<br/>Questions I ask with every new engagement.
 
 **[[Fees]]**<br/>How I bill clients.
+
+_link::https://gist.github.com/dperuo/2e999d78086e1fe28cc9f574095607fe[Gists]_
