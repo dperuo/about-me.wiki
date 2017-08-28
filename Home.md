@@ -5,3 +5,9 @@ Hello and welcome! Thank you for your interest. Please read the documents below 
 **[[Playbook]]**<br/>How I like to build projects.
 
 **[[Dev Skills]]**<br/>Hard technical skills I bring to the table.
+
+** [[Speaker Agreement]]<br/>Speaking agreement for conferences and workshops.
+
+** [[Questions]]<br/>Questions I ask with every new engagement.
+
+** [[Fees]]<br/>How I bill clients.
