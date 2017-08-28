@@ -1,6 +1,12 @@
 :toc:
 
+
+== Introduction
+
 Welcome to my playbook. It details how I to build projects. It's a living document that updates often. Hat tips to http://playbook.thoughtbot.com/[thoughtbot] and http://playbook.hanno.co/[Hanno] for the idea.
+
+
+
 
 == Value Convention over Configuration
 
