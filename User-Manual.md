@@ -42,15 +42,15 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 
 ## How to Communicate With Me
 
-- **Be Blunt**<br/>Tell me what I need to know, not what you think I want to hear. Never https://en.wiktionary.org/wiki/sugarcoat[sugarcoat] or https://en.wiktionary.org/wiki/bury_the_lead#English[bury the lead]. I cannot read your mind or second-guess what you're really trying to say.
+- **Be Blunt**<br/>Tell me what I need to know, not what you think I want to hear. Never [sugarcoat](https://en.wiktionary.org/wiki/sugarcoat) or [bury the lead](https://en.wiktionary.org/wiki/bury_the_lead#English). I cannot read your mind or second-guess what you're really trying to say.
 
-- **Start at the End**<br/>Put the https://hbr.org/2016/11/how-to-write-email-with-military-precision[bottom line up front]. Give me the https://en.wikipedia.org/wiki/TL;DR[TL;DR]. I'll probe for details as I need them.
+- **Start at the End**<br/>Put the [bottom line up front](https://hbr.org/2016/11/how-to-write-email-with-military-precision). Give me the [TL;DR](https://en.wikipedia.org/wiki/TL;DR). I'll probe for details as I need them.
 
 - **No Blame, No Excuses**<br/>Say what you mean, mean what you say, don't be mean when you say it. I will do the same.
 
 - **Offer Solutions**<br/>Come to me not just with problems, but with good solutions and your recommended course of action.
 
-- **Disagree When Needed**<br/>If I say something you disagree with, tell me. I respect people who have the https://www.amazon.jobs/principles[confidence] to question their colleagues.
+- **Disagree When Needed**<br/>If I say something you disagree with, tell me. I respect people who have the [confidence](https://www.amazon.jobs/principles) to question their colleagues.
 
 
 
@@ -62,7 +62,7 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 
 - **Give Me a Reality Check**<br/>I set the bar very high for myself. Please tell me if I'm acting like a dick or being unrealistic about what we can do in the time we have.
 
-- **Find a Better Way**<br/>I like new ideas and better options. I make decisions https://digitalkickstart.com/the-4070-rule-and-how-it-applies-to-you/[quickly] and will pivot as needed if we need to move in a different direction.
+- **Find a Better Way**<br/>I like new ideas and better options. I make decisions [quickly](https://digitalkickstart.com/the-4070-rule-and-how-it-applies-to-you/) and will pivot as needed if we need to move in a different direction.
 
 
 
