@@ -25,7 +25,7 @@ Use [sensible defaults](https://en.wikipedia.org/wiki/Convention_over_configurat
 
 ## Keep Things Simple and Easy to Understand
 
-Look for simple, elegant solutions. Look for future-proof solutions. Subtract and delete before adding new code. The best solutions [look like magic](https://www.youtube.com/watch?v=r2CbbBLVaPk) and should [Just Work(TM)](https://en.wikipedia.org/wiki/Principle_of_least_astonishment).
+Look for simple, elegant solutions. Look for future-proof solutions. Subtract and delete before adding new code. The best solutions [look like magic](https://www.youtube.com/watch?v=r2CbbBLVaPk) and should [Just Work™️)](https://en.wikipedia.org/wiki/Principle_of_least_astonishment).
 
 
 
