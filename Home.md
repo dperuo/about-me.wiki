@@ -1,5 +1,7 @@
 Welcome to the about-me wiki!
 
+Check out my [[User Manual]] and [[Playbook]]!!
+
 Etiam porta sem malesuada magna mollis euismod. Maecenas sed diam eget risus varius blandit sit amet non magna. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur blandit tempus porttitor. Praesent commodo cursus magna, vel scelerisque nisl consectetur et.
 
 Maecenas faucibus mollis interdum. Donec sed odio dui. Donec sed odio dui. Donec sed odio dui. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.
