@@ -1,4 +1,4 @@
-Hello and welcome to my playbook. It details how I to build projects. It's a living document that updates often. Hat tips to [thoughtbot](http://playbook.thoughtbot.com/) and [Hanno](http://playbook.hanno.co/) for the idea.
+Hello and welcome to my playbook. It details how I to build projects. It's a living document that updates often. Hat tips to http://playbook.thoughtbot.com/[thoughtbot] and http://playbook.hanno.co/[Hanno] for the idea.
 
 <!-- TOC insertAnchor:false -->
 
@@ -25,13 +25,13 @@ Use [sensible defaults](https://en.wikipedia.org/wiki/Convention_over_configurat
 
 ## Keep Things Simple and Easy to Understand
 
-Look for simple, elegant solutions. Look for future-proof solutions. Subtract and delete before adding new code. The best solutions [look like magic](https://www.youtube.com/watch?v=r2CbbBLVaPk) and should [Just Work™️](https://en.wikipedia.org/wiki/Principle_of_least_astonishment).
+Look for simple, elegant solutions. Look for future-proof solutions. Subtract and delete before adding new code. The best solutions [look like magic](https://www.youtube.com/watch?v=r2CbbBLVaPk) and should [Just Work:tm:](https://en.wikipedia.org/wiki/Principle_of_least_astonishment).
 
 
 
 ## Done Is Better Than Perfect
 
-Perfection takes too long. Iterate [often](https://www.youtube.com/watch?v=jHyU54GhfGs). Keep the [feedback loop](https://www.youtube.com/watch?v=jHyU54GhfGs) as short as possible. [Disagree and commit](https://www.youtube.com/watch?v=jHyU54GhfGs) when needed.
+Perfection takes too long. Iterate [often](https://www.youtube.com/watch?v=jHyU54GhfGs). Keep the [feedback loop](https://en.wikipedia.org/wiki/OODA_loop) as short as possible. [Disagree and commit](https://www.amazon.jobs/principles) when needed.
 
 
 
@@ -55,13 +55,13 @@ Don't reinvent the wheel. Start with existing options and iterate from there.
 
 ## Automate Everything
 
-Automate everything. This let's you focus on [deep work](https://www.youtube.com/watch?v=jHyU54GhfGs).
+Automate everything. This let's you focus on [deep work](http://calnewport.com/blog/2012/11/21/knowledge-workers-are-bad-at-working-and-heres-what-to-do-about-it/).
 
 
 
 ## Code Should Do One Thing Well
 
-Code should be self-contained and follow [Unix philosophy](https://www.youtube.com/watch?v=jHyU54GhfGs):
+Code should be self-contained and follow [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy):
 
 1. Each module and component does one thing well.
 1. Larger, more complex modules and components build on top of smaller, simplier modules and components.
@@ -77,10 +77,10 @@ The purpose of your code should be clear, direct, and easy to grok without searc
 
 ## Use the Best Tool for the Job
 
-Don't put [square pegs in round holes](https://www.youtube.com/watch?v=jHyU54GhfGs). Use the right tool for the task at hand.
+Don't put [square pegs in round holes](https://en.wikipedia.org/wiki/Square_peg_in_a_round_hole). Use the right tool for the task at hand.
 
 
 
 ## Keep the End User in Mind
 
-Users should be the heroes of their own stories. Actions should have a narrative with well-defined beginnings, middles, and ends. [Don't make them think](https://www.youtube.com/watch?v=jHyU54GhfGs). Successes should be clearly rewarded. The best narratives [adapt to the user](https://www.youtube.com/watch?v=jHyU54GhfGs).
+Users should be the heroes of their own stories. Actions should have a narrative with well-defined beginnings, middles, and ends. [Don't make them think](http://www.uxbooth.com/articles/10-usability-lessons-from-steve-krugs-dont-make-me-think/). Successes should be clearly rewarded. The best narratives [adapt to the user](http://www.uxbooth.com/articles/progressive-content/).
