@@ -19,7 +19,7 @@ endif::[]
 
 WARNING: _This document is still under construction_
 
-Hello and thank you! It's an honor to speak at your event. This document outlines how we should work together. Please read it carefully and get in touch if you have questions. Hat tip to http://willdayble.com/speaking#speaker-rider[Will Dayble] and https://gist.github.com/malarkey/4031110[Stuff & Nonsense] for the idea.
+Hello and thank you! It's an honor to speak at your event. This document outlines how we should work together. Please read it carefully and get in touch if you have questions. Hat tips for the idea go to http://willdayble.com/speaking#speaker-rider[Will Dayble] and https://gist.github.com/malarkey/4031110[Stuff & Nonsense].
 
 We’ll always do our best to fulfill your needs and meet your expectations, but it’s important to have things written down so that we both know what’s what, who should do what and when, and what will happen if something goes wrong. In this agreement, you won’t find any complicated legal terms or long passages of unreadable text. We’ve no desire to trick you into signing something that you might later regret. What we do want is what’s best for both parties, now and in the future.
 
