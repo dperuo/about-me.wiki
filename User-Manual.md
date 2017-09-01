@@ -1,4 +1,4 @@
-Hello and welcome to my user manual. It details who I am, what I value, and how best to work with me. It's a living document that updates often. Hat tips to [Leah Fessler](https://qz.com/1046131/writing-a-user-manual-at-work-makes-teams-less-anxious-and-more-productive/) and [Abby Falik](https://www.linkedin.com/pulse/leaders-need-user-manuals-what-i-learned-writing-mine-abby-falik) for the idea.
+Hello and welcome to my user manual. It details who I am, what I value, and how best to work with me. It's a living document that updates often. Hat tips for the idea go to [Leah Fessler](https://qz.com/1046131/writing-a-user-manual-at-work-makes-teams-less-anxious-and-more-productive/) and [Abby Falik](https://www.linkedin.com/pulse/leaders-need-user-manuals-what-i-learned-writing-mine-abby-falik).
 
 <!-- TOC insertAnchor:false -->
 
