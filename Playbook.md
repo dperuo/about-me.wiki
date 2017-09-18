@@ -54,7 +54,7 @@ Don't reinvent the wheel. Start with existing options and iterate from there.
 
 ## Automate Everything
 
-Automate everything. This let's you focus on [deep work](http://calnewport.com/blog/2012/11/21/knowledge-workers-are-bad-at-working-and-heres-what-to-do-about-it/).
+Automate everything. This lets you focus on [deep work](http://calnewport.com/blog/2012/11/21/knowledge-workers-are-bad-at-working-and-heres-what-to-do-about-it/).
 
 
 
@@ -64,8 +64,8 @@ Code should follow [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosop
 
 1. Each thing does one thing well.
 1. Each thing is self-contained.
-1. Larger, more complex things build on top of smaller, simplier things.
-1. Things can work using a simple API.
+1. Larger, more complex things build on top of smaller, simpler things.
+1. Things can work together using a simple API.
 
 
 ## Code Should Be Explicit
