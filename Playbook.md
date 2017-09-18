@@ -2,7 +2,7 @@ Hello and welcome to my playbook. It details how I to build projects. It's a liv
 
 <!-- TOC insertAnchor:false -->
 
-- [Value Convention over Configuration](#value-convention-over-configuration)
+- [Use Systems and Checklists](#use-systems-and-checklists)
 - [Keep Things Simple and Easy to Understand](#keep-things-simple-and-easy-to-understand)
 - [Done Is Better Than Perfect](#done-is-better-than-perfect)
 - [Work Autonomously, Take Ownership](#work-autonomously-take-ownership)
@@ -17,10 +17,9 @@ Hello and welcome to my playbook. It details how I to build projects. It's a liv
 <!-- /TOC -->
 
 
-## Value Convention over Configuration
+## Use Systems and Checklists
 
-Use [sensible defaults](https://en.wikipedia.org/wiki/Convention_over_configuration), common architectures, and common styleguides across all projects.
-
+Use [good defaults](https://en.wikipedia.org/wiki/Convention_over_configuration). Use systems and checklists. Use common architectures and style guides for all projects.
 
 
 ## Keep Things Simple and Easy to Understand
@@ -43,7 +42,7 @@ No blame. No excuses. Say what you mean, mean what you say, don't be mean when y
 
 ## Ask Questions, Give Answers
 
-Communicate with your team. Ask questions, share answers. Avoid silos. Spread knowledge as quickly as possible. Trust your team to do the same.
+Communicate with your team. Ask questions, share answers. Avoid silos. Spread knowledge fast. Trust your team to do the same.
 
 
 
@@ -61,12 +60,12 @@ Automate everything. This let's you focus on [deep work](http://calnewport.com/b
 
 ## Code Should Do One Thing Well
 
-Code should be self-contained and follow [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy):
+Code should follow [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy):
 
-1. Each module and component does one thing well.
-1. Larger, more complex modules and components build on top of smaller, simplier modules and components.
-1. All modules and componenets must be "plug-and-play" ready: Adding new modules and componenets to a project must be as simple as importing the appropriate file or folder and wiring it into the project.
-
+1. Each thing does one thing well.
+1. Each thing is self-contained.
+1. Larger, more complex things build on top of smaller, simplier things.
+1. Things can work using a simple API.
 
 
 ## Code Should Be Explicit
@@ -83,4 +82,4 @@ Don't put [square pegs in round holes](https://en.wikipedia.org/wiki/Square_peg_
 
 ## Keep the End User in Mind
 
-Users should be the heroes of their own stories. Actions should have a narrative with well-defined beginnings, middles, and ends. [Don't make them think](http://www.uxbooth.com/articles/10-usability-lessons-from-steve-krugs-dont-make-me-think/). Successes should be clearly rewarded. The best narratives [adapt to the user](http://www.uxbooth.com/articles/progressive-content/).
+Users should be the heroes of their own stories. Actions should have a narrative with well-defined beginnings, middles, and ends. [Don't make users think](http://www.uxbooth.com/articles/10-usability-lessons-from-steve-krugs-dont-make-me-think/). Reward users when they succeed. The best narratives [adapt to the user](http://www.uxbooth.com/articles/progressive-content/).
