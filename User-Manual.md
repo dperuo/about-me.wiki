@@ -59,7 +59,7 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 
 - **Raise Issues Early**<br/>If there's a mistake or something is heading off the rails, please tell me before the crash. Failure is great; surprises are not.
 
-- **Give Me a Reality Check**<br/>I set the bar very high for myself. Please tell me if I'm acting like a dick or being unrealistic about what we can do in the time we have.
+- **Give Me a Reality Check**<br/>I set the bar very high. Please tell me if I'm acting like a dick or being unrealistic about what we can do in the time we have.
 
 - **Find a Better Way**<br/>I like new ideas and better options. I make decisions [quickly](https://digitalkickstart.com/the-4070-rule-and-how-it-applies-to-you/) and will pivot as needed if we need to move in a different direction.
 
