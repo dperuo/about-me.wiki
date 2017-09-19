@@ -32,7 +32,7 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 
 - **Maximize ROI**<br/>In both time and money. Focus on value. Leverage your assets. Use force multipliers. [Do less](https://www.youtube.com/watch?v=TrvLEgPpV8s). Find the [objectives and key results](https://en.wikipedia.org/wiki/OKR).
 
-- **Predict and Delegate**<br/>Like Verne Harnish [says](https://www.amazon.com/Mastering-Rockefeller-Habits-Increase-Growing/dp/0978774957), "The two most important attributes of effective leaders are their ability to predict and to delegate." The better we delegate accountability, the better we can predict outcomes.
+- **Predict and Delegate**<br/>Like Verne Harnish [says](https://www.amazon.com/Mastering-Rockefeller-Habits-Increase-Growing/dp/0978774957), _"The two most important attributes of effective leaders are their ability to predict and to delegate."_ The better we delegate accountability, the better we can predict outcomes.
 
 - **Done Is Better Than Perfect**<br/>Perfection takes too long. Iterate [often](https://www.youtube.com/watch?v=jHyU54GhfGs). Keep the [feedback loop](https://en.wikipedia.org/wiki/OODA_loop) as short as possible. [Disagree and commit](https://www.amazon.jobs/principles) when needed.
 
