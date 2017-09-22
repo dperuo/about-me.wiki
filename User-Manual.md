@@ -51,7 +51,7 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 
 - **Disagree When Needed**<br/>If I say something you disagree with, tell me. I respect people who have the [confidence](https://www.amazon.jobs/principles) to question their colleagues.
 
-- **Protect Your Time**<br/>Time is a resource. Know your limits. Don't take on more than you can do in the time you have.
+- **Protect Your Time**<br/>Time is a resource. Know your limits. Don't take on more than you can do in the time you have. Tell me when you are at capacity and your plate is full.
 
 
 
