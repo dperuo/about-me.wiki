@@ -21,14 +21,12 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 
 - **Take Ownership**<br/>No blame. No excuses.
 
-- **Say "No"**<br/>Time is a resource. Know your limits. Don't take on more than you can do in the time you have.
+- **Play to Win**<br/>_Winning_ is very different than _not losing_. If we're going to play the game, let's play the game to win.
 
 
 
 
 ## My Style
-
-- **Play to Win**<br/>_Winning_ is very different than _not losing_. If we're going to play the game, let's play the game to win.
 
 - **Maximize ROI**<br/>In both time and money. Focus on value. Leverage your assets. Use force multipliers. [Do less](https://www.youtube.com/watch?v=TrvLEgPpV8s). Find the [objectives and key results](https://en.wikipedia.org/wiki/OKR).
 
@@ -52,6 +50,9 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 - **Offer Solutions**<br/>Always come to me with good solutions and your recommended course of action.
 
 - **Disagree When Needed**<br/>If I say something you disagree with, tell me. I respect people who have the [confidence](https://www.amazon.jobs/principles) to question their colleagues.
+
+- **Protect Your Time**<br/>Time is a resource. Know your limits. Don't take on more than you can do in the time you have.
+
 
 
 
