@@ -58,7 +58,7 @@ Passion. Crush it, every day.
 
 ## My Style
 
-- **Maximize ROI**<br/>In both time and money. Focus on value. Leverage your assets. Use force multipliers. [Do less](https://www.youtube.com/watch?v=TrvLEgPpV8s). Find the [objectives and key results](https://en.wikipedia.org/wiki/OKR).
+- **Maximize ROI**<br/>In both time and money. Focus on value. Leverage your assets. Use force multipliers. [Do less](https://www.youtube.com/watch?v=TrvLEgPpV8s). Find the [Objectives, Key Results](https://en.wikipedia.org/wiki/OKR), and [Key Performance Indicator](https://www.klipfolio.com/resources/kpi-examples).
 
 - **Predict and Delegate**<br/>Like Verne Harnish [says](https://www.amazon.com/Mastering-Rockefeller-Habits-Increase-Growing/dp/0978774957), _"The two most important attributes of effective leaders are their ability to predict and to delegate."_ The better we delegate accountability, the better we can predict outcomes.
 
