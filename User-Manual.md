@@ -39,7 +39,7 @@ Passion. Crush it, every day.
 
 - **Take Ownership**<br/>No blame. No excuses.
 
-- **Play to Win**<br/>_Winning_ is very different than _not losing_. If we're going to play the game, let's play the game to win.
+- **Play to Win**<br/>_Winning_ is very different than _not losing_. If we're going to play the game, play the game to win. Crush it, every day.
 
 
 
