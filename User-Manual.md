@@ -31,7 +31,7 @@ Philanthropy. Act with benevolence towards the communities in which we invest
 Passion. Crush it, every day.
 -->
 
-- **Do Good Work**<br/>Generate "Good Karma" in the universe. You should always feel comfortable telling your mother about what you do and how you do it.
+- **Do Good Work**<br/>Create "Good Karma" in the universe. You should always feel comfortable telling your mother about what you do and how you do it.
 
 - **Deliver as Promised**<br/>Say what you mean, mean what you say, don't be mean when you say it. Trust your team to do the same.
 
