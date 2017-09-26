@@ -49,7 +49,7 @@ Passion. Crush it, every day.
 
 - **Pay It Forward**<br/>Empower others to reach their goals. Spread knowledge fast. Teach others what you know. Learn new things.
 
-- **Keep It Fun**<br/>Act with kindness and love. Leave people with happy memories.
+- **Keep It Fun**<br/>Act with kindness and love. Find the joy. Leave people with happy memories.
 
 - **Take Ownership**<br/>No blame. No excuses. How you do anything is how you do everything.
 
