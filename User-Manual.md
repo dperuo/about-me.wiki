@@ -31,6 +31,7 @@ Philanthropy. Act with benevolence towards the communities in which we invest
 Passion. Crush it, every day.
 -->
 
+<!--
 - **Do Good Work**<br/>Create "Good Karma" in the universe. You should always feel comfortable telling your mother about what you do and how you do it.
 
 - **Deliver as Promised**<br/>Say what you mean, mean what you say, don't be mean when you say it. Trust your team to do the same.
@@ -40,8 +41,19 @@ Passion. Crush it, every day.
 - **Take Ownership**<br/>No blame. No excuses.
 
 - **Play to Win**<br/>_Winning_ is very different than _not losing_. If we're going to play the game, play the game to win. Crush it, every day.
+-->
 
+- **Do Good Work**<br/>Create “Good Karma” in the universe. You should always feel comfortable telling your mother about what you do and how you do it.
 
+- **Deliver as Promised**<br/>Say what you mean, mean what you say, don't be mean when you say it. Trust your team to do the same.
+
+- **Pay It Forward**<br/>Empower others to reach their goals. Spread knowledge fast. Teach others what you know. Learn new things.
+
+- **Keep It Fun**<br/>Act with kindness and love. Leave people with happy memories.
+
+- **Take Ownership**<br/>No blame. No excuses. How you do anything is how you do everything.
+
+- **Play to Win**<br/>_Winning_ is very different than _not losing_. If we're going to play the game, play the game to win. Crush it, every day.
 
 
 ## My Style
