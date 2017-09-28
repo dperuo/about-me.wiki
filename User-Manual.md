@@ -2,7 +2,7 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 
 <!-- TOC insertAnchor:false -->
 
-- [My Values](#my-values)
+- [My Core Values](#my-core-values)
 - [My Style](#my-style)
 - [How to Communicate With Me](#how-to-communicate-with-me)
 - [How to Help Me](#how-to-help-me)
@@ -11,7 +11,7 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 <!-- /TOC -->
 
 
-## My Values
+## My Core Values
 
 <!--
 Integrity. Practice good ethics and maintain excellence in personal character
@@ -22,7 +22,7 @@ Empowerment. Nurture and provide the means for artists and students to thrive
 
 Education. Believe in and commit to personal growth and development. Teach others what you know.
 
-Entertainment. Create positive, hospitable, memorable experiences 
+Entertainment. Create positive, hospitable, memorable experiences
 
 Leadership. Take action & follow through. Persevere & don’t give up. No excuses. How you do anything is how you do everything.
 
@@ -101,7 +101,7 @@ Passion. Crush it, every day.
 
 ## Work Hours
 
-- **I Don't Track the Hours You Work**<br/>My focus is on the value we bring to our clients and customers. If you can do that in 30 minutes while sitting on a park bench in Zurich, then do it!
+<!-- - **I Don't Track the Hours You Work**<br/>My focus is on the value we bring to our clients and customers. If you can do that in 30 minutes while sitting on a park bench in Zurich, then do it! -->
 
 - **Make Team Communication Easy**<br/>We are a global team and work across a lot of time zones. Please make communication easy. Keep your workday within standard working hours: 7 am – 7 pm in your time zone. Be clear with your team that you are working between X and Y times and coordinate as needed.
 
