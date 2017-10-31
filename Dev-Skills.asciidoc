@@ -1,8 +1,10 @@
 :toc: preamble
+:toc-title:
 
-= Hello
+= Welcome to My Dev Skills List
 
-Welcome to my dev skills list. It details all the skills and technologies I've used on projects. It's a living document that updates often.
+It details all the skills and technologies I've used on projects. It's a living document that updates often.
+
 
 == Top Skills
 
@@ -10,7 +12,6 @@ Welcome to my dev skills list. It details all the skills and technologies I've u
 - HTML + CSS
 - Laravel + PHP
 - Python + Bash
-
 
 
 
@@ -99,7 +100,6 @@ Welcome to my dev skills list. It details all the skills and technologies I've u
 
 
 
-
 == Server-Side & Dev-Ops
 
 === Server-Side Scripting
@@ -166,8 +166,6 @@ Welcome to my dev skills list. It details all the skills and technologies I've u
 - Ubuntu Linux
 - Vagrant
 - WebAPI
-
-
 
 
 
