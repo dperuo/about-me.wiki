@@ -77,7 +77,7 @@ Passion. Crush it, every day.
 
 - **No Blame, No Excuses**<br/>Say what you mean, mean what you say, don't be mean when you say it. I will do the same.
 
-- **Offer Solutions**<br/>Always come to me with good solutions and your recommended course of action.
+- **Offer Solutions**<br/>Always come to me with good solutions and your recommended plan of action.
 
 - **Disagree When Needed**<br/>If I say something you disagree with, tell me. I respect people who have the [confidence](https://www.amazon.jobs/principles) to question their colleagues.
 
