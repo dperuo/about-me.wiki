@@ -1,9 +1,9 @@
 :toc: preamble
 :toc-title:
 
-= Welcome to My Dev Skills List
+= Skills List
 
-It details all the skills and technologies I've used on projects. It's a living document that updates often.
+Hello and Welcome to my Dev Skills List. It details all the skills and technologies I've used on projects. It's a living document that updates often.
 
 
 == Top Skills
