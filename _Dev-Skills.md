@@ -20,7 +20,7 @@ Hello and welcome to my dev skills list. It details all the skills and technolog
 
 ## Top Skills
 
-- Angular + JavaScript
+- Angular + Ionic
 - HTML + CSS
 - Laravel + PHP
 - Python + Bash
@@ -164,6 +164,7 @@ Hello and welcome to my dev skills list. It details all the skills and technolog
 - CouchDB
 - Debian Linux
 - Docker
+- Docker Compose
 - Fedoria Linux
 - iOS
 - Kali Linux
@@ -179,8 +180,6 @@ Hello and welcome to my dev skills list. It details all the skills and technolog
 - Ubuntu Linux
 - Vagrant
 - WebAPI
-
-
 
 
 
@@ -246,5 +245,6 @@ Hello and welcome to my dev skills list. It details all the skills and technolog
 ## Experimenting With
 
 - Ansible
+- Ruby
 - Vault (HashiCorp)
 
