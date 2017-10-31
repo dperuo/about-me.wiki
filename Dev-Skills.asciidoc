@@ -1,6 +1,8 @@
 :toc: preamble
 
-Hello and welcome to my dev skills list. It details all the skills and technologies I've used on projects. It's a living document that updates often.
+= Hello
+
+Welcome to my dev skills list. It details all the skills and technologies I've used on projects. It's a living document that updates often.
 
 == Top Skills
 
