@@ -4,3 +4,4 @@ Hello and welcome! Please click the links to learn more about me and how I like 
 
 **[[Playbook]]**<br/>How I like to build projects.
 
+**[[Dev Skills]]**<br/>Technologies I know and use.
