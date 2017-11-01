@@ -230,5 +230,5 @@ Hello and Welcome to my Dev Skills List. It details all the skills and technolog
 
 - Ansible
 - Ruby
+- Stencil
 - Vault (HashiCorp)
-
