@@ -34,7 +34,7 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 
 - **Done Is Better Than Perfect**<br/>Perfection takes too long. Iterate [often](https://www.youtube.com/watch?v=jHyU54GhfGs). Keep the [feedback loop](https://en.wikipedia.org/wiki/OODA_loop) as short as possible. [Disagree and commit](https://www.amazon.jobs/principles) when needed.
 
-- **Work in Small Blocks of Time**<br/>I break my day into small blocks of time, just like [Bill Gates and Elon Musk](http://www.businessinsider.com/bill-gates-elon-musk-scheduling-habit-2017-8). My blocks are 6 minutes long. I fit all my work into multiples of these blocks.
+- **Work in Small Blocks of Time**<br/>I break my day into small blocks of time, just like [Bill Gates and Elon Musk](http://www.businessinsider.com/bill-gates-elon-musk-scheduling-habit-2017-8). My blocks are 6 minutes long. I fit all my work into multiples of [these blocks](https://gist.github.com/dperuo/f29a48fce8d306140a46e3bbed422ea0).
 
 - **Schedule Meetings in Advance**<br/>All meetings and appointments should be scheduled in advance. I use Google Calendar to schedule meetings and appointments. Please use my gCal email address for all meeting and appointment invites. 
 
