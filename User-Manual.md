@@ -13,36 +13,6 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 
 ## My Core Values
 
-<!--
-Integrity. Practice good ethics and maintain excellence in personal character
-
-Inspiration. Motivate and help others to realize and achieve their goals
-
-Empowerment. Nurture and provide the means for artists and students to thrive
-
-Education. Believe in and commit to personal growth and development. Teach others what you know.
-
-Entertainment. Create positive, hospitable, memorable experiences
-
-Leadership. Take action & follow through. Persevere & don’t give up. No excuses. How you do anything is how you do everything.
-
-Philanthropy. Act with benevolence towards the communities in which we invest
-
-Passion. Crush it, every day.
--->
-
-<!--
-- **Do Good Work**<br/>Create "Good Karma" in the universe. You should always feel comfortable telling your mother about what you do and how you do it.
-
-- **Deliver as Promised**<br/>Say what you mean, mean what you say, don't be mean when you say it. Trust your team to do the same.
-
-- **Pay It Forward**<br/>Communicate with your team. Ask questions, share answers. Avoid silos. Spread knowledge fast.
-
-- **Take Ownership**<br/>No blame. No excuses.
-
-- **Play to Win**<br/>_Winning_ is very different than _not losing_. If we're going to play the game, play the game to win. Crush it, every day.
--->
-
 - **Do Good Work**<br/>Create “Good Karma” in the universe. You should always feel comfortable telling your mother about what you do and how you do it.
 
 - **Deliver as Promised**<br/>Say what you mean, mean what you say, don't be mean when you say it. Trust your team to do the same.
