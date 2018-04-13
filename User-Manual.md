@@ -28,15 +28,15 @@ Hello and welcome to my user manual. It details who I am, what I value, and how 
 
 ## My Style
 
-- **Maximize ROI**<br/>In both time and money. Focus on value. Leverage your assets. Use force multipliers. [Do less](https://www.youtube.com/watch?v=TrvLEgPpV8s). Find the [Objectives, Key Results](https://en.wikipedia.org/wiki/OKR), and [Key Performance Indicator](https://www.klipfolio.com/resources/kpi-examples).
+- **Maximize ROI**<br/>Focus on value. Leverage your time and money. Use force multipliers. [Do less](https://www.youtube.com/watch?v=TrvLEgPpV8s). Find the [Objectives, Key Results](https://en.wikipedia.org/wiki/OKR), and [Key Performance Indicator](https://www.klipfolio.com/resources/kpi-examples).
 
-- **Predict and Delegate**<br/>Like Verne Harnish [says](https://www.amazon.com/Mastering-Rockefeller-Habits-Increase-Growing/dp/0978774957), _"The two most important attributes of effective leaders are their ability to predict and to delegate."_ The better we delegate accountability, the better we can predict outcomes.
+- **Predict and Delegate**<br/>_"The two most important attributes of effective leaders are their ability to predict and to delegate."_ ([Verne Harnish](https://www.amazon.com/Mastering-Rockefeller-Habits-Increase-Growing/dp/0978774957))
 
 - **Done Is Better Than Perfect**<br/>Perfection takes too long. Iterate [often](https://www.youtube.com/watch?v=jHyU54GhfGs). Keep the [feedback loop](https://en.wikipedia.org/wiki/OODA_loop) as short as possible. [Disagree and commit](https://www.amazon.jobs/principles) when needed.
 
-- **Work in Small Blocks of Time**<br/>I break my day into small blocks of time, just like [Bill Gates and Elon Musk](http://www.businessinsider.com/bill-gates-elon-musk-scheduling-habit-2017-8). My blocks are 6 minutes long. I fit all my work into multiples of [these blocks](https://gist.github.com/dperuo/f29a48fce8d306140a46e3bbed422ea0).
+- **Work in Small Blocks of Time**<br/>I break my day into small blocks of time like [Bill Gates and Elon Musk](http://www.businessinsider.com/bill-gates-elon-musk-scheduling-habit-2017-8). My blocks are 6 minutes long. I fit all my work into multiples of [these blocks](https://gist.github.com/dperuo/f29a48fce8d306140a46e3bbed422ea0).
 
-- **Schedule Meetings in Advance**<br/>All meetings and appointments should be scheduled in advance. I use Google Calendar to schedule meetings and appointments. Please use my gCal email address for all meeting and appointment invites. 
+- **Schedule Meetings in Advance**<br/>Scheduled all meetings and appointments with me  in advance. I use Google Calendar to schedule meetings and appointments. Please use my gCal email address for all meeting and appointment invites. 
 
 - **Use the Playbook**<br/>When in doubt, consult the [[Playbook]].
 
