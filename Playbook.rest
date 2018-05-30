@@ -1,5 +1,3 @@
-.. sectnum::
-
 .. _thoughtbot: http://playbook.thoughtbot.com/
 .. _Hanno: http://playbook.hanno.co/
 
