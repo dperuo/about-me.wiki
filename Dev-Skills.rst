@@ -207,6 +207,7 @@ Collaboration & Documentation
 - Markdown
 - Mercurial
 - Postman
+- reStructuredText
 - Scrum
 - Slack
 - SourceTree
@@ -243,5 +244,4 @@ Experimenting With
 ------------------
 
 - Ansible
-- reStructuredText
 - Vault (HashiCorp)
