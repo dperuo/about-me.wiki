@@ -3,6 +3,8 @@
 
 Hello and welcome to my playbook. It details how I to build projects. It's a living document that updates often. Hat tips to `thoughtbot`_ and `Hanno`_ for the idea.
 
+**Last Update: 2018-05-31**
+
 .. contents::
     :depth: 2
     :backlinks: none
